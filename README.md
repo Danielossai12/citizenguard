@@ -28,19 +28,20 @@ Citizen report → Guardian (input check) → AI verifier → OpenAQ data → Ve
 
 ## Architecture
 
+```
 citizenguard/
 ├── app.py                  # Main entry point (Hugging Face Spaces)
 ├── fetch_air_data.py       # OpenAQ API integration
 ├── verify.py               # Core verification pipeline
 ├── red_team.py             # Adversarial test suite (10 attacks)
+├── requirements.txt        # Dependencies
 ├── app/
 │   └── app.py              # Gradio web interface
 ├── security/
 │   └── guardian.py         # Input + output security layer
 └── docs/
-    └── red_team_results.json
-
-    ---
+    └── red_team_results.json  # Red team findings
+```
 
 ## Security Layer: The Guardian
 
